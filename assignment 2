@@ -1,0 +1,168 @@
+## 1. What is UAT? Who performs it and what is its purpose?
+
+**UAT (User Acceptance Testing)** is the final phase of testing where actual business users or clients verify that the application meets their business requirements and is ready for production.
+
+### Who performs UAT?
+
+* Business users
+* Clients/Customers
+* Product Owners
+* Subject Matter Experts (SMEs)
+
+### Purpose of UAT
+
+* Validate business requirements.
+* Ensure the application supports real-world business scenarios.
+* Confirm the system is ready for production release.
+* Obtain customer/business sign-off.
+
+**Example:**
+For an online banking application, business users verify whether fund transfers, account statements, and bill payments work according to business expectations.
+
+---
+
+## 2. Difference Between Functional and Non-Functional Testing
+
+| Functional Testing                                  | Non-Functional Testing                                     |
+| --------------------------------------------------- | ---------------------------------------------------------- |
+| Verifies **what the system does**.                  | Verifies **how well the system performs**.                 |
+| Checks business requirements and features.          | Checks performance, usability, security, reliability, etc. |
+| Focuses on correctness of functionality.            | Focuses on quality attributes.                             |
+| Example: Login, Registration, Search functionality. | Example: Load, Stress, Security, Performance testing.      |
+
+### Functional Testing Examples
+
+* Unit Testing
+* Integration Testing
+* System Testing
+* Smoke Testing
+* Regression Testing
+* UAT
+
+### Non-Functional Testing Examples
+
+* Load Testing
+* Stress Testing
+* Performance Testing
+* Security Testing
+* Usability Testing
+* Compatibility Testing
+
+---
+
+## 3. Load Testing: Functional or Non-Functional?
+
+**Load Testing is a Non-Functional Testing type.**
+
+### Why?
+
+Load testing checks:
+
+* How the application behaves under expected user load.
+* Response time.
+* Throughput.
+* Resource utilization (CPU, Memory).
+* System stability.
+
+It does **not** verify whether a feature works correctly. Instead, it measures how efficiently the feature performs when many users access it simultaneously.
+
+### Example
+
+Suppose 5,000 users log into an e-commerce website at the same time.
+
+Load testing verifies:
+
+* Does the site remain responsive?
+* How quickly pages load?
+* Can the server handle the traffic?
+
+Since it evaluates **performance characteristics**, it falls under **Non-Functional Testing**.
+
+---
+
+## 4. What is Exploratory Testing and When Do We Perform It?
+
+**Exploratory Testing** is a testing approach where the tester simultaneously learns, designs, and executes test cases without relying heavily on predefined test scripts.
+
+### Characteristics
+
+* No detailed test cases required.
+* Tester explores the application based on experience and intuition.
+* Helps uncover unexpected defects.
+
+### When is it performed?
+
+* When requirements are unclear.
+* When there is limited documentation.
+* During early product releases.
+* When there is limited testing time.
+* After scripted testing to discover hidden issues.
+
+### Example
+
+A tester opens an e-commerce website and randomly:
+
+* Adds products to cart.
+* Removes products.
+* Refreshes pages.
+* Uses browser back/forward buttons.
+* Enters unusual inputs.
+
+This exploration may reveal defects not covered by formal test cases.
+
+---
+
+## 5. What is Black Box Testing and How Does It Differ from White Box Testing?
+
+### Black Box Testing
+
+Black Box Testing verifies application functionality without looking at the internal code.
+
+The tester focuses on:
+
+* Inputs
+* Outputs
+* Business requirements
+
+### Example
+
+Testing a login page:
+
+* Enter valid credentials → Login successful.
+* Enter invalid credentials → Error message displayed.
+
+The tester does not need to know how the code is written.
+
+---
+
+### White Box Testing
+
+White Box Testing verifies the internal code, logic, conditions, loops, and program flow.
+
+Usually performed by:
+
+* Developers
+* Automation engineers with coding knowledge
+
+### Example
+
+Checking:
+
+* Whether all code paths are executed.
+* Branch coverage.
+* Loop coverage.
+* Condition coverage.
+
+---
+
+### Black Box vs White Box Testing
+
+| Black Box Testing              | White Box Testing                        |
+| ------------------------------ | ---------------------------------------- |
+| Tests functionality.           | Tests internal code structure.           |
+| No code knowledge required.    | Code knowledge required.                 |
+| Focuses on inputs and outputs. | Focuses on logic, paths, and conditions. |
+| Usually done by QA/Testers.    | Usually done by Developers.              |
+| Requirement-based testing.     | Code-based testing.                      |
+
+
